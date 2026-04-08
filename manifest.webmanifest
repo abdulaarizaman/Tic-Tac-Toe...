@@ -1,0 +1,19 @@
+{
+  "name": "Tic-Tac-Toe",
+  "short_name": "TicTacToe",
+  "description": "A clean Tic-Tac-Toe game with Player vs Player and AI vs Human modes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e6e8e7",
+  "theme_color": "#000",
+  "icons": [
+    {
+      "src": "logo.jpeg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
